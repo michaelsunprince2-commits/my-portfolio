@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael Portfolio Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="portfolio-shell">
+    <section class="book-stage" aria-label="Michael Portfolio Book">
+      <div class="book-toolbar">
+        <p class="book-title">Michael Portfolio Book</p>
+        <div class="toolbar-actions" aria-label="Portfolio controls">
+          <button class="icon-button" type="button" id="themeToggle" aria-label="Toggle dark or light mode" title="Toggle theme">
+            <span aria-hidden="true">T</span>
+          </button>
+          <button class="icon-button" type="button" id="prevPage" aria-label="Previous page" title="Previous page">
+            <span aria-hidden="true">&larr;</span>
+          </button>
+          <button class="icon-button" type="button" id="nextPage" aria-label="Next page" title="Next page">
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </div>
+
+      <article class="book cover-view is-active" data-spread="0" aria-label="Cover page">
+        <section class="cover-panel">
+          <figure class="profile-frame">
+            <img src="images/michael.jpeg" alt="Portrait of Michael Tyohee Myangega">
+          </figure>
+          <p class="label">Software Developer & Cybersecurity Student</p>
+          <h1>Michael Tyohee Myangega</h1>
+          <p class="tagline">Turning skills, projects, and ideas into secure digital solutions.</p>
+          <div class="cover-actions">
+            <button class="primary-button" type="button" id="openPortfolio">Open Portfolio</button>
+            <a class="secondary-button" href="mailto:myangegamichael6@gmail.com">Contact Me</a>
+          </div>
+        </section>
+      </article>
+
+      <article class="book spread" data-spread="1" aria-label="About and skills pages">
+        <section class="page left-page">
+          <p class="page-number">01</p>
+          <h2>About Me</h2>
+          <p>
+            I am Michael Tyohee Myangega, a software and cybersecurity student passionate about
+            building secure digital systems. I enjoy working on web development, database management,
+            ethical hacking, and secure online platforms.
+          </p>
+          <p>
+            My goal is to create useful technology that solves real problems while keeping users,
+            data, and online systems protected.
+          </p>
+          <div class="note-box">
+            <strong>Career Interest</strong>
+            <span>Secure web applications, student platforms, monitoring systems, and digital tools.</span>
+          </div>
+          <dl class="profile-facts" aria-label="Profile summary">
+            <div>
+              <dt>Location</dt>
+              <dd>Nigeria</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web Security</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Open to projects</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="page right-page">
+          <p class="page-number">02</p>
+          <h2>Skills</h2>
+          <div class="skill-group">
+            <h3>Web Development</h3>
+            <ul class="chip-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cybersecurity</h3>
+            <ul class="chip-list">
+              <li>Security Testing</li>
+              <li>Vulnerability Checking</li>
+              <li>Login Monitoring</li>
+              <li>IP Tracking</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="chip-list">
+              <li>VS Code</li>
+              <li>XAMPP</li>
+              <li>GitHub</li>
+              <li>Kali Linux</li>
+              <li>Figma</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+
+      <article class="book spread" data-spread="2" aria-label="Projects and education pages">
+        <section class="page left-page">
+          <p class="page-number">03</p>
+          <h2>Projects</h2>
+          <div class="project-list">
+            <article class="project-card">
+              <div class="project-preview campus-preview" aria-hidden="true">CN</div>
+              <h3>Verified Student Accommodation Website</h3>
+              <p>A secure platform that helps students find verified accommodation and communicate safely with landlords.</p>
+              <span>HTML, CSS, JavaScript, PHP, MySQL</span>
+              <div class="project-actions">
+                <a href="https://campus-nest.great-site.net" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/michaelsunprince2-commits/CampusHub" target="_blank" rel="noopener noreferrer" aria-label="https://github.com/michaelsunprince2-commits/CampusHub">GitHub</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview security-preview" aria-hidden="true">LH</div>
+              <h3>LINCOLNHUB Cybersecurity Monitoring System</h3>
+              <p>A system for monitoring login attempts, IP tracking, suspicious activities, and security alerts.</p>
+              <span>PHP, MySQL, Security Logs</span>
+              <div class="project-actions">
+                <a href="#" aria-label="Add live demo link for LINCOLNHUB">Live Demo</a>
+                <a href="#" aria-label="Add GitHub repository link for LINCOLNHUB">GitHub</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview fashion-preview" aria-hidden="true">PM</div>
+              <h3>Pure Modesty Fashion Hub</h3>
+              <p>A fashion and e-commerce website for modest clothing and branding.</p>
+              <span>Frontend,PHP,MYSQL, Branding, E-commerce</span>
+              <div class="project-actions">
+                <a href="#" aria-label="Add live demo link for Pure Modesty Fashion Hub">Live Demo</a>
+                <a href="#" aria-label="Add GitHub repository link for Pure Modesty Fashion Hub">GitHub</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview fashion-preview" aria-hidden="true">PM</div>
+              <h3>O2 VERIFIED</h3>
+              <p>A fashion and e-commerce website for modest clothing and branding.</p>
+              <span>Frontend,PHP,MYSQL, Branding, E-commerce</span>
+              <div class="project-actions">
+                <a href="#" aria-label="Add live demo link for Pure Modesty Fashion Hub">Live Demo</a>
+                <a href="#" aria-label="Add GitHub repository link for Pure Modesty Fashion Hub">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="page right-page">
+          <p class="page-number">04</p>
+          <h2>Education</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>Software Development</h3>
+              <p>Frontend development, backend basics, database systems, and web application design.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>Cybersecurity Studies</h3>
+              <p>Website security, vulnerability awareness, system monitoring, and ethical hacking practice.</p>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <article class="book spread" data-spread="3" aria-label="Learning and CV pages">
+        <section class="page left-page">
+          <p class="page-number">05</p>
+          <h2>Currently Learning</h2>
+          <div class="certificate-grid">
+            <article class="certificate-card">
+              <span>Web</span>
+              <h3>Frontend Development</h3>
+              <p>Improving HTML, CSS, JavaScript, responsive design, and user interface development.</p>
+            </article>
+            <article class="certificate-card">
+              <span>Security</span>
+              <h3>Cybersecurity Practice</h3>
+              <p>Learning website security testing, vulnerability awareness, login monitoring, and IP tracking.</p>
+            </article>
+            <article class="certificate-card">
+              <span>Tools</span>
+              <h3>Professional Tools</h3>
+              <p>Practicing with GitHub, Figma, XAMPP, MySQL, VirtualBox, Kali Linux, and VS Code.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="page right-page">
+          <p class="page-number">06</p>
+          <h2>CV & Availability</h2>
+          <p>
+            Keep a current CV in the assets folder so employers, lecturers, and clients can download
+            your profile immediately.
+          </p>
+          <div class="cv-panel">
+            <h3>Michael Tyohee Myangega</h3>
+            <p>Software Developer & Cybersecurity Student</p>
+            <a class="primary-button" href="assets/cv.html" target="_blank" rel="noopener noreferrer">View CV</a>
+          </div>
+          <div class="note-box">
+            <strong>Availability</strong>
+            <span>Open to academic projects, web development work, and cybersecurity learning opportunities.</span>
+          </div>
+        </section>
+      </article>
+
+      <article class="book spread" data-spread="4" aria-label="Contact pages">
+        <section class="page left-page">
+          <p class="page-number">07</p>
+          <h2>Contact</h2>
+          <div class="contact-list">
+            <a href="mailto:myangegamichael6@gmail.com">
+              <span>Email</span>
+              myangegamichael6@gmail.com
+            </a>
+            <a href="https://wa.me/2347045488767" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp">
+              <span>WhatsApp</span>
+              07045488767
+            </a>
+            <a href="https://github.com/michaelsunprince2-commits" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub">
+              <span>GitHub</span>
+              michael-sun-prince2-commits
+            </a>
+            <a href="https://www.linkedin.com/in/myangega-michael-tyohee" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn">
+              <span>LinkedIn</span>
+             michael-tyohee-myangega
+            </a>
+            <p>
+              <span>Location</span>
+              Nigeria
+            </p>
+          </div>
+        </section>
+
+        <section class="page right-page">
+          <p class="page-number">08</p>
+          <h2>Send a Message</h2>
+          <p>
+            Use the form to prepare an email message. It opens your mail app with the details filled in.
+          </p>
+          <form class="contact-form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="primary-button" type="submit">Send Message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </section>
+      </article>
+
+      <div class="progress-dots" aria-label="Portfolio page indicator">
+        <button class="dot is-active" type="button" data-target="0" aria-label="Go to cover"></button>
+        <button class="dot" type="button" data-target="1" aria-label="Go to about and skills"></button>
+        <button class="dot" type="button" data-target="2" aria-label="Go to projects and education"></button>
+        <button class="dot" type="button" data-target="3" aria-label="Go to learning and CV"></button>
+        <button class="dot" type="button" data-target="4" aria-label="Go to contact"></button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
