@@ -1,0 +1,23 @@
+{
+  "name": "my-portfolio",
+  "version": "1.0.0",
+  "description": "A personal portfolio website designed as an open book frame. It presents Michael Tyohee Myangega's biography, skills, projects, education, current learning areas, and contact information in a creative frontend layout.",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michaelsunprince2-commits/my-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/michaelsunprince2-commits/my-portfolio/issues"
+  },
+  "homepage": "https://github.com/michaelsunprince2-commits/my-portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
